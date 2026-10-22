@@ -1,6 +1,7 @@
 {
   "tokens": [
     "TOKEN_BOT_ANDA_DI_SINI",
-    "8585552638:AAHRuiuVh0e_RIdHyzjFL5tg5NyRN4zKLq8"
+    "8585552638:AAHRuiuVh0e_RIdHyzjFL5tg5NyRN4zKLq8",
+    "8414039558:AAFAX-4qa4FnS4ROQD6RzNfoICUgRfW-wc4"
     ]
 }
